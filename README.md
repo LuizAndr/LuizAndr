@@ -1,4 +1,4 @@
-<h1 align="center">Olá 👋 Eu sou o Luiz Andrade</h1>
+<h1 align="center">Olá 👋 Eu sou o Luiz Gustavo</h1>
 
 <p align="center">
   <strong>Engenharia de Controle e Automação @ UFSC</strong> 🇧🇷 <br>
