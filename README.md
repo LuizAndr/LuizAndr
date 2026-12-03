@@ -33,29 +33,6 @@
 
 <h3></h3>
 
-<h3 align="center">Projetos em Destaque</h3>
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <a href="https://github.com/LuizAndr/alert-driver"><strong>alert-driver</strong></a><br>
-        <sub>Monitoramento em tempo real de sonolência e uso de celular ao volante (Python, OpenCV, YOLOv3 + Kodular)</sub>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/LuizAndr/Terminal-Interativo-com-B-Tree"><strong>Terminal Interativo (B+ Tree)</strong></a><br>
-        <sub>Simulação de terminal Unix/Linux em Python utilizando estrutura de dados B+ Tree</sub>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/LuizAndr/Meu-primeiro-jogo-em-Python"><strong>Primeiro Jogo em Python</strong></a><br>
-        <sub>Projeto introdutório de desenvolvimento de jogos em Python</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<h3></h3>
-
 <!-- Cards de Estatísticas -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=LuizAndr&show_icons=true&theme=react&hide_border=true" height="150" alt="GitHub stats" />
