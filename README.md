@@ -34,10 +34,11 @@
 <h3></h3>
 
 <!-- Cards de Estatísticas -->
+<!-- Cards de Estatísticas -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LuizAndr&show_icons=true&theme=react&hide_border=true" height="150" alt="GitHub stats" />
+  <img src="./profile-summary-card-output/react/0-profile-details.svg" height="150" alt="Profile details" />
   <img width="12" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizAndr&layout=compact&theme=react&hide_border=true" height="150" alt="Top languages" />
+  <img src="./profile-summary-card-output/react/3-stats.svg" height="150" alt="GitHub stats" />
 </div>
 
 <h3></h3>
