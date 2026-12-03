@@ -28,12 +28,11 @@
 <h3></h3>
 
 <div align="center">
-  <img src="./terminal.svg" alt="Terminal Neofetch - Luiz Andrade" width="760" />
+  <img src="./terminal.svg" alt="Terminal Neofetch - Luiz" width="760" />
 </div>
 
 <h3></h3>
 
-<!-- Cards de Estatísticas -->
 <!-- Cards de Estatísticas -->
 <div align="center">
   <img src="./profile-summary-card-output/react/0-profile-details.svg" height="150" alt="Profile details" />
