@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310" role="img" aria-label="Terminal Neofetch - Luiz Andrade">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .topbar { fill: #161b22; }
+    .divider { stroke: #30363d; stroke-width: 1; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 13.5px; }
+    .title { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; fill: #8b949e; }
+    .green { fill: #3fb950; font-weight: 700; }
+    .blue { fill: #58a6ff; font-weight: 700; }
+    .cyan { fill: #61dafb; font-weight: 700; }
+    .text { fill: #c9d1d9; }
+    .muted { fill: #6e7681; }
+
+    .line { opacity: 0; animation: fadeIn 0.35s ease forwards; }
+    .d1 { animation-delay: 0.15s; }
+    .d2 { animation-delay: 0.35s; }
+    .d3 { animation-delay: 0.55s; }
+    .d4 { animation-delay: 0.75s; }
+    .d5 { animation-delay: 0.95s; }
+    .d6 { animation-delay: 1.15s; }
+    .d7 { animation-delay: 1.35s; }
+    .d8 { animation-delay: 1.55s; }
+
+    .cursor { fill: #61dafb; animation: blink 1s step-end infinite; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(3px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="758" height="308" rx="12" class="bg" />
+  <path d="M13 1.75 H747 A11.25 11.25 0 0 1 758.25 13 V36 H1.75 V13 A11.25 11.25 0 0 1 13 1.75 Z" class="topbar" />
+  <line x1="1" y1="36" x2="759" y2="36" class="divider" />
+
+  
+  <circle cx="22" cy="19" r="5.5" fill="#ff5f56" />
+  <circle cx="40" cy="19" r="5.5" fill="#ffbd2e" />
+  <circle cx="58" cy="19" r="5.5" fill="#27c93f" />
+  <text x="380" y="23" text-anchor="middle" class="title">luiz@ufsc: ~</text>
+
+  
+  <text x="24" y="64" class="mono">
+    <tspan class="green">luiz@ufsc</tspan><tspan class="text">:</tspan><tspan class="blue">~</tspan><tspan class="text">$ neofetch --luiz</tspan>
+  </text>
+
+  
+  <g transform="translate(36, 94)" class="line d1">
+    <rect x="0" y="0" width="144" height="144" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+    
+    <path d="M18 32 H42 L50 40" fill="none" stroke="#30363d" stroke-width="1.5" stroke-linecap="round" />
+    <circle cx="18" cy="32" r="2.5" fill="#3fb950" />
+    <path d="M126 112 H102 L94 104" fill="none" stroke="#30363d" stroke-width="1.5" stroke-linecap="round" />
+    <circle cx="126" cy="112" r="2.5" fill="#61dafb" />
+    
+    <path d="M38 56 L58 72 L38 88" fill="none" stroke="#61dafb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="68" y1="88" x2="104" y2="88" stroke="#3fb950" stroke-width="5" stroke-linecap="round" />
+    <text x="72" y="124" text-anchor="middle" class="mono muted" font-size="11">UFSC // ECA</text>
+  </g>
+
+  
+  <text x="212" y="106" class="mono line d1">
+    <tspan class="blue">LuizAndr</tspan><tspan class="text">@</tspan><tspan class="green">github</tspan>
+  </text>
+  <text x="212" y="124" class="mono muted line d1">────────────────────────────────────────────</text>
+
+  <text x="212" y="148" class="mono line d2">
+    <tspan class="cyan">Curso</tspan><tspan class="muted">..... </tspan><tspan class="text">Eng. de Controle e Automação @ UFSC</tspan>
+  </text>
+  <text x="212" y="170" class="mono line d3">
+    <tspan class="cyan">Foco</tspan><tspan class="muted">...... </tspan><tspan class="text">Visão Computacional, Dados &amp; Automação</tspan>
+  </text>
+  <text x="212" y="192" class="mono line d4">
+    <tspan class="cyan">Stack</tspan><tspan class="muted">..... </tspan><tspan class="text">Python, OpenCV, YOLOv3, Linux, Git</tspan>
+  </text>
+  <text x="212" y="214" class="mono line d5">
+    <tspan class="cyan">Destaque</tspan><tspan class="muted">.. </tspan><tspan class="text">alert-driver • B+ Tree Terminal</tspan>
+  </text>
+  <text x="212" y="236" class="mono line d6">
+    <tspan class="cyan">Local</tspan><tspan class="muted">..... </tspan><tspan class="text">Florianópolis, SC - Brasil</tspan>
+  </text>
+
+  
+  <g transform="translate(212, 248)" class="line d7">
+    <rect x="0" y="0" width="22" height="12" rx="2" fill="#21262d" />
+    <rect x="26" y="0" width="22" height="12" rx="2" fill="#f85149" />
+    <rect x="52" y="0" width="22" height="12" rx="2" fill="#3fb950" />
+    <rect x="78" y="0" width="22" height="12" rx="2" fill="#d29922" />
+    <rect x="104" y="0" width="22" height="12" rx="2" fill="#58a6ff" />
+    <rect x="130" y="0" width="22" height="12" rx="2" fill="#bc8cff" />
+    <rect x="156" y="0" width="22" height="12" rx="2" fill="#61dafb" />
+    <rect x="182" y="0" width="22" height="12" rx="2" fill="#c9d1d9" />
+  </g>
+
+  
+  <g class="line d8">
+    <text x="24" y="288" class="mono">
+      <tspan class="green">luiz@ufsc</tspan><tspan class="text">:</tspan><tspan class="blue">~</tspan><tspan class="text">$</tspan>
+    </text>
+    <rect x="128" y="275" width="8.5" height="15" rx="1" class="cursor" />
+  </g>
+</svg>
