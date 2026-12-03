@@ -7,14 +7,14 @@
 
 <h3></h3>
 
-<!-- Tech Stack (adicione mais ícones em skillicons.dev, ex: c,cpp,arduino,matlab,docker) -->
+<!-- Tech Stack -->
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,opencv,linux,git,github,vscode" height="55" alt="tech stack" />
 </div>
 
 <h3></h3>
 
-<!-- Contato (substitua pelos seus links reais) -->
+<!-- Contato -->
 <div align="center">
   <a href="https://www.linkedin.com/in/luiz-gustavo-andrade-dos-santos-4871a4235/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="LinkedIn" />
@@ -23,6 +23,12 @@
   <a href="mailto:luiigandradesantos@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="Email" />
   </a>
+</div>
+
+<h3></h3>
+
+<div align="center">
+  <img src="./terminal.svg" alt="Terminal Neofetch - Luiz Andrade" width="760" />
 </div>
 
 <h3></h3>
@@ -58,12 +64,3 @@
 </div>
 
 <h3></h3>
-
-<!-- Gráfico de Contribuições Pac-Man (requer a GitHub Action abaixo) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuizAndr/LuizAndr/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LuizAndr/LuizAndr/output/pacman-contribution-graph.svg" />
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/LuizAndr/LuizAndr/output/pacman-contribution-graph.svg" />
-  </picture>
-</div>
